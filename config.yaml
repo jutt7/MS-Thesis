@@ -1,0 +1,21 @@
+task_name: "maxsat"
+
+llm:
+  primary_model: "gpt-4o-mini"
+  api_base: "https://api.openai.com/v1"
+  temperature: 0.3
+  top_p: 0.9
+  max_tokens: 512
+
+iterations: 50
+num_islands: 1
+programs_per_iteration: 1
+target_score: 1.0
+
+early_stop:
+  success_threshold: 0.999
+
+cascade_evaluation: false
+# Files
+initial_program_path: "examples/max_sat/initial_program.py"
+evaluation_file: "examples/max_sat/evaluator.py"

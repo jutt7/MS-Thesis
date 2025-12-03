@@ -1,0 +1,109 @@
+2025-11-28 16:42:01,751 - openevolve.controller - INFO - Logging to openevolve/examples/max_sat/openevolve_output/logs/openevolve_20251128_164201.log
+2025-11-28 16:42:01,763 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2025-11-28 16:42:01,783 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: gpt-4o-mini
+2025-11-28 16:42:01,783 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: gpt-4o-mini (weight: 1.00)
+2025-11-28 16:42:01,788 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2025-11-28 16:42:01,788 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2025-11-28 16:42:01,788 - openevolve.database - INFO - Initialized program database with 0 programs
+2025-11-28 16:42:01,789 - openevolve.evaluator - INFO - Successfully loaded evaluation function from openevolve/examples/max_sat/evaluator.py
+2025-11-28 16:42:01,789 - openevolve.evaluator - WARNING - Configuration has 'cascade_evaluation: true' but evaluator 'openevolve/examples/max_sat/evaluator.py' does not define 'evaluate_stage1' function. This will fall back to direct evaluation, making the cascade setting useless. Consider setting 'cascade_evaluation: false' or implementing cascade functions.
+2025-11-28 16:42:01,789 - openevolve.evaluator - INFO - Initialized evaluator with openevolve/examples/max_sat/evaluator.py
+2025-11-28 16:42:01,789 - openevolve.controller - INFO - Initialized OpenEvolve with openevolve/examples/max_sat/initial_program.py
+2025-11-28 16:42:01,789 - openevolve.controller - INFO - Adding initial program to database
+2025-11-28 16:42:01,791 - openevolve.evaluator - INFO - Evaluated program fe87f57c-3294-4de7-8e5b-60dd208f6ef5 in 0.00s: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=101, solution=101
+2025-11-28 16:42:01,791 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2025-11-28 16:42:01,795 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2025-11-28 16:42:01,795 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2025-11-28 16:42:01,795 - openevolve.controller - INFO - Using island-based evolution with 5 islands
+2025-11-28 16:42:01,795 - openevolve.database - INFO - Island Status:
+2025-11-28 16:42:01,795 - openevolve.database - INFO -  * Island 0: 1 programs, best=0.8333, avg=0.8333, diversity=0.00, gen=0 (best: fe87f57c-3294-4de7-8e5b-60dd208f6ef5)
+2025-11-28 16:42:01,795 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2025-11-28 16:42:01,795 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2025-11-28 16:42:01,795 - openevolve.database - INFO -    Island 3: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2025-11-28 16:42:01,795 - openevolve.database - INFO -    Island 4: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2025-11-28 16:42:01,795 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 10000 iterations (total: 10001)
+2025-11-28 16:42:01,798 - openevolve.process_parallel - INFO - Early stopping disabled
+2025-11-28 16:42:11,860 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 5}
+2025-11-28 16:42:11,860 - openevolve.process_parallel - INFO - Iteration 1: Program 59ea8fc8-1bc3-4a5f-83ed-6cc21e9898c8 (parent: fe87f57c-3294-4de7-8e5b-60dd208f6ef5) completed in 9.83s
+2025-11-28 16:42:11,860 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:42:21,885 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 0}
+2025-11-28 16:42:21,885 - openevolve.database - INFO - New best program bb14f778-5138-4791-ab30-2a4f6f2e5643 replaces fe87f57c-3294-4de7-8e5b-60dd208f6ef5 (combined_score: 0.8333 → 1.0000, +0.1667)
+2025-11-28 16:42:21,885 - openevolve.process_parallel - INFO - Iteration 2: Program bb14f778-5138-4791-ab30-2a4f6f2e5643 (parent: fe87f57c-3294-4de7-8e5b-60dd208f6ef5) completed in 10.02s
+2025-11-28 16:42:21,886 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:42:21,886 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 2: bb14f778-5138-4791-ab30-2a4f6f2e5643
+2025-11-28 16:42:32,117 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 9}
+2025-11-28 16:42:32,117 - openevolve.process_parallel - INFO - Iteration 3: Program 3a5291c5-d4d9-47ac-bc8a-93908a04666e (parent: fe87f57c-3294-4de7-8e5b-60dd208f6ef5) completed in 10.24s
+2025-11-28 16:42:32,117 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:42:40,616 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 3}
+2025-11-28 16:42:40,617 - openevolve.process_parallel - INFO - Iteration 4: Program bf32e24d-1407-4c64-b174-afa2027ab1e2 (parent: fe87f57c-3294-4de7-8e5b-60dd208f6ef5) completed in 8.50s
+2025-11-28 16:42:40,617 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=101, solution=101
+2025-11-28 16:42:49,933 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 1}
+2025-11-28 16:42:49,933 - openevolve.process_parallel - INFO - Iteration 5: Program 6b06c3e1-f66c-4701-b4f6-3e45efc627dc (parent: fe87f57c-3294-4de7-8e5b-60dd208f6ef5) completed in 9.32s
+2025-11-28 16:42:49,933 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:43:01,198 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 2, 'diversity': 0}
+2025-11-28 16:43:01,198 - openevolve.process_parallel - INFO - Iteration 6: Program 5e1d392a-9850-4943-b167-3397ca50927d (parent: 59ea8fc8-1bc3-4a5f-83ed-6cc21e9898c8) completed in 11.26s
+2025-11-28 16:43:01,198 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:43:09,903 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 0}
+2025-11-28 16:43:09,903 - openevolve.process_parallel - INFO - Iteration 7: Program a888899e-8d07-4c75-827e-5b2a2b799698 (parent: 59ea8fc8-1bc3-4a5f-83ed-6cc21e9898c8) completed in 8.70s
+2025-11-28 16:43:09,904 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:43:19,845 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 2}
+2025-11-28 16:43:19,845 - openevolve.process_parallel - INFO - Iteration 8: Program 5df873d5-7f3d-4998-a212-fdfa10e22971 (parent: 3a5291c5-d4d9-47ac-bc8a-93908a04666e) completed in 9.94s
+2025-11-28 16:43:19,845 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:43:31,820 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 0}
+2025-11-28 16:43:31,821 - openevolve.database - INFO - Island 0 MAP-Elites coverage reached 10.0% (10/100 cells)
+2025-11-28 16:43:31,821 - openevolve.process_parallel - INFO - Iteration 9: Program 1568cca0-fadf-40f7-a65b-8d9780923a1f (parent: bb14f778-5138-4791-ab30-2a4f6f2e5643) completed in 11.97s
+2025-11-28 16:43:31,821 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=101, solution=101
+2025-11-28 16:43:42,261 - openevolve.database - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.833 -> 1.000)
+2025-11-28 16:43:42,261 - openevolve.process_parallel - INFO - Iteration 10: Program e478902e-8a23-45a2-9df8-acbe9f8ffedb (parent: 3a5291c5-d4d9-47ac-bc8a-93908a04666e) completed in 10.45s
+2025-11-28 16:43:42,261 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:43:50,150 - openevolve.database - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.833 -> 1.000)
+2025-11-28 16:43:50,151 - openevolve.process_parallel - INFO - Iteration 11: Program 434c949d-877d-4d63-9145-8063c5ad27f3 (parent: 59ea8fc8-1bc3-4a5f-83ed-6cc21e9898c8) completed in 7.88s
+2025-11-28 16:43:50,151 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:43:59,060 - openevolve.process_parallel - INFO - Iteration 12: Program 48247b81-f45a-4c04-9e5f-5df136a90af9 (parent: 3a5291c5-d4d9-47ac-bc8a-93908a04666e) completed in 8.91s
+2025-11-28 16:43:59,060 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:44:07,967 - openevolve.process_parallel - INFO - Iteration 13: Program 07a9c3c4-9fe4-4a64-babe-a72a4c9936b1 (parent: a888899e-8d07-4c75-827e-5b2a2b799698) completed in 8.91s
+2025-11-28 16:44:07,968 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:44:18,104 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 7, 'diversity': 4}
+2025-11-28 16:44:18,104 - openevolve.process_parallel - INFO - Iteration 14: Program 2a2c2eff-a74f-4820-b1f7-edc8cf529774 (parent: fe87f57c-3294-4de7-8e5b-60dd208f6ef5) completed in 10.13s
+2025-11-28 16:44:18,104 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:44:27,856 - openevolve.process_parallel - INFO - Iteration 15: Program dddc3255-5c14-41e0-a000-54beecf81654 (parent: e478902e-8a23-45a2-9df8-acbe9f8ffedb) completed in 9.76s
+2025-11-28 16:44:27,857 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:44:38,171 - openevolve.process_parallel - INFO - Iteration 16: Program c12a29b1-025b-407b-8de0-0220aecdf849 (parent: e478902e-8a23-45a2-9df8-acbe9f8ffedb) completed in 10.31s
+2025-11-28 16:44:38,172 - openevolve.process_parallel - INFO - Metrics: combined_score=0.0000, success=0.0000, message='int' object is not subscriptable, solution=000
+2025-11-28 16:44:48,120 - openevolve.process_parallel - INFO - Iteration 17: Program c836f5aa-9ac2-4c6f-a461-e5867332c66c (parent: 434c949d-877d-4d63-9145-8063c5ad27f3) completed in 9.94s
+2025-11-28 16:44:48,120 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:45:02,240 - openevolve.process_parallel - INFO - Iteration 18: Program 14380337-b38b-4d45-ac9e-bba1122892c9 (parent: 48247b81-f45a-4c04-9e5f-5df136a90af9) completed in 14.12s
+2025-11-28 16:45:02,240 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:45:16,271 - openevolve.process_parallel - INFO - Iteration 19: Program 6ac2b68b-3d16-400d-877a-7c053ffc04c2 (parent: 07a9c3c4-9fe4-4a64-babe-a72a4c9936b1) completed in 14.03s
+2025-11-28 16:45:16,272 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=101, solution=101
+2025-11-28 16:45:32,654 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 3, 'diversity': 0}
+2025-11-28 16:45:32,654 - openevolve.process_parallel - INFO - Iteration 20: Program 1e0dffed-a5d5-4344-83d3-76ae7ac30001 (parent: dddc3255-5c14-41e0-a000-54beecf81654) completed in 16.38s
+2025-11-28 16:45:32,654 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:45:43,404 - openevolve.process_parallel - INFO - Iteration 21: Program d31be50a-cc8f-4f5f-90fd-46c1d844e9c2 (parent: 434c949d-877d-4d63-9145-8063c5ad27f3) completed in 10.75s
+2025-11-28 16:45:43,404 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:45:52,615 - openevolve.process_parallel - INFO - Iteration 22: Program 0b22507f-b713-4d43-b14e-423478b5b1f9 (parent: 2a2c2eff-a74f-4820-b1f7-edc8cf529774) completed in 9.22s
+2025-11-28 16:45:52,615 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:46:02,651 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 7, 'diversity': 1}
+2025-11-28 16:46:02,651 - openevolve.process_parallel - INFO - Iteration 23: Program cc2975d6-721a-43f9-9eb2-b1b8e6d375b5 (parent: 14380337-b38b-4d45-ac9e-bba1122892c9) completed in 10.03s
+2025-11-28 16:46:02,652 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:46:10,937 - openevolve.process_parallel - INFO - Iteration 24: Program 942a38b7-6b65-4d58-8374-f3109ea9a210 (parent: 5e1d392a-9850-4943-b167-3397ca50927d) completed in 8.29s
+2025-11-28 16:46:10,937 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:46:20,164 - openevolve.process_parallel - INFO - Iteration 25: Program 5e6ff2b2-0e53-4678-89a0-8568b140c8f8 (parent: a888899e-8d07-4c75-827e-5b2a2b799698) completed in 9.22s
+2025-11-28 16:46:20,164 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:46:29,990 - openevolve.process_parallel - INFO - Iteration 26: Program 77020c5e-7292-4809-9589-9d5b74de1788 (parent: 2a2c2eff-a74f-4820-b1f7-edc8cf529774) completed in 9.83s
+2025-11-28 16:46:29,990 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:46:40,025 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 1}
+2025-11-28 16:46:40,025 - openevolve.process_parallel - INFO - Iteration 27: Program 08fb0e36-e421-4a52-9aba-af7ee1602a2b (parent: 48247b81-f45a-4c04-9e5f-5df136a90af9) completed in 10.03s
+2025-11-28 16:46:40,025 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:46:50,474 - openevolve.process_parallel - INFO - Iteration 28: Program 3894b2da-2594-4404-8b13-ca0f4b1b4d4f (parent: 6ac2b68b-3d16-400d-877a-7c053ffc04c2) completed in 10.45s
+2025-11-28 16:46:50,475 - openevolve.process_parallel - INFO - Metrics: combined_score=1.0000, success=1.0000, message=Soft Score: 6/6 | sol=011, solution=011
+2025-11-28 16:46:59,892 - openevolve.process_parallel - INFO - Iteration 29: Program 58a85aaf-8348-43c1-8ebe-22e8dc3d36ab (parent: 942a38b7-6b65-4d58-8374-f3109ea9a210) completed in 9.42s
+2025-11-28 16:46:59,892 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:47:09,729 - openevolve.process_parallel - INFO - Iteration 30: Program 3937beba-834e-4924-8279-5b0f4cdf8165 (parent: 5df873d5-7f3d-4998-a212-fdfa10e22971) completed in 9.83s
+2025-11-28 16:47:09,729 - openevolve.process_parallel - INFO - Metrics: combined_score=0.8333, success=0.0000, message=Soft Score: 5/6 | sol=100, solution=100
+2025-11-28 16:47:20,089 - openevolve.controller - INFO - Received signal 2, initiating graceful shutdown...
+2025-11-28 16:47:20,089 - openevolve.process_parallel - INFO - Graceful shutdown requested...
+2025-11-28 16:47:20,097 - openevolve.process_parallel - INFO - Shutdown requested, canceling remaining evaluations...
+2025-11-28 16:47:20,097 - openevolve.process_parallel - INFO - ✅ Evolution completed - Shutdown requested
+2025-11-28 16:47:20,097 - openevolve.controller - INFO - Evolution stopped due to shutdown request
+2025-11-28 16:47:20,141 - openevolve.controller - INFO - Force exit requested - terminating immediately
